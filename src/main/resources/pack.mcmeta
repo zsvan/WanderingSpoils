@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Wandering Trader drops their current trade stock on death by player (configurable)"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "gamerule",
+  "definition": {
+    "type": "Logic",
+    "displayName": "Enable wandering trader drops",
+    "description": "Whether wandering trader should drop items on death",
+    "category": "DROPS",
+    "defaultValueLogic": true,
+    "defaultValueNumber": 0
+  }
+}

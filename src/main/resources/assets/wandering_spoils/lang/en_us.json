@@ -1,0 +1,4 @@
+{
+  "gamerule.doWanderingTraderDrops": "Enable wandering trader drops",
+  "gamerule.doWanderingTraderDrops.description": "Whether wandering trader should drop items on death"
+}
